@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="406" viewBox="0 0 840 406" role="img" aria-label="t1byte terminal profile">
+  <defs>
+    <linearGradient id="accentGradLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0969da" />
+      <stop offset="100%" stop-color="#8250df" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .title { font-size: 12px; fill: #57606a; }
+      .prompt-sym { font-size: 13.5px; fill: #1a7f37; font-weight: 700; }
+      .cmd { font-size: 13.5px; fill: #1f2328; }
+      .flag { font-size: 13.5px; fill: #0969da; }
+      .header { font-size: 14px; fill: #0969da; font-weight: 700; }
+      .sep { font-size: 13px; fill: #d0d7de; }
+      .key { font-size: 12px; fill: #8250df; font-weight: 600; }
+      .colon { font-size: 12px; fill: #8c959f; }
+      .val { font-size: 12px; fill: #1f2328; }
+      .val-muted { font-size: 12px; fill: #656d76; }
+      .val-now { font-size: 12px; fill: #bc4c00; font-weight: 600; }
+      .caption { font-size: 11px; fill: #656d76; letter-spacing: 1px; }
+    </style>
+  </defs>
+
+  <!-- Window frame -->
+  <rect x="0.5" y="0.5" width="839" height="405" rx="12" fill="#ffffff" stroke="#d0d7de" />
+
+  <!-- Title bar -->
+  <path d="M 12.5 0.5 H 827.5 A 12 12 0 0 1 839.5 12.5 V 38 H 0.5 V 12.5 A 12 12 0 0 1 12.5 0.5 Z" fill="#f6f8fa" />
+  <line x1="0.5" y1="38" x2="839.5" y2="38" stroke="#d0d7de" />
+
+  <!-- macOS traffic lights -->
+  <circle cx="22" cy="19" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="19" r="6" fill="#27c93f" />
+
+  <!-- Window title -->
+  <text x="420" y="23" text-anchor="middle" class="mono title">t1byte@github: ~ — zsh</text>
+
+  <!-- Command line -->
+  <text x="28" y="70" class="mono">
+    <tspan class="prompt-sym">❯ </tspan><tspan class="cmd">neofetch </tspan><tspan class="flag">--user t1byte</tspan>
+  </text>
+
+  <!-- Left column: 8x6 bit-matrix ("t1" in 1 byte width) -->
+  <g transform="translate(32, 120)">
+    <!-- Row 0: . # . . . . # . -->
+    <rect x="0"   y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="23"  y="0" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="69"  y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="138" y="0" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="0" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+
+    <!-- Row 1: # # # . . # # . -->
+    <rect x="0"   y="23" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="23"  y="23" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="23" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="69"  y="23" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="23" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="23" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="138" y="23" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="23" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+
+    <!-- Row 2: . # . . . . # . -->
+    <rect x="0"   y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="23"  y="46" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="69"  y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="138" y="46" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="46" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+
+    <!-- Row 3: . # . . . . # . -->
+    <rect x="0"   y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="23"  y="69" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="69"  y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="138" y="69" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="69" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+
+    <!-- Row 4: . # . . . . # . -->
+    <rect x="0"   y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="23"  y="92" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="69"  y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="138" y="92" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="92" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+
+    <!-- Row 5: . # # . . # # # -->
+    <rect x="0"   y="115" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="23"  y="115" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="46"  y="115" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="69"  y="115" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="92"  y="115" width="18" height="18" rx="4" fill="#f6f8fa" stroke="#eaeef2" />
+    <rect x="115" y="115" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="138" y="115" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+    <rect x="161" y="115" width="18" height="18" rx="4" fill="url(#accentGradLight)" />
+
+    <text x="90" y="158" text-anchor="middle" class="mono caption">0x01 · t1byte</text>
+  </g>
+
+  <!-- Right column: neofetch specs -->
+  <g transform="translate(242, 112)">
+    <text x="0" y="0" class="mono header">t1byte@github</text>
+    <line x1="0" y1="14" x2="564" y2="14" stroke="#d0d7de" stroke-width="1" />
+
+    <text x="0" y="42" class="mono key">Role</text>
+    <text x="88" y="42" class="mono colon">:</text>
+    <text x="102" y="42" class="mono val">Software Engineer</text>
+
+    <text x="0" y="68" class="mono key">Languages</text>
+    <text x="88" y="68" class="mono colon">:</text>
+    <text x="102" y="68" class="mono val">TypeScript, JavaScript, PHP, HTML/CSS</text>
+
+    <text x="0" y="94" class="mono key">Frontend</text>
+    <text x="88" y="94" class="mono colon">:</text>
+    <text x="102" y="94" class="mono val">React, Next.js, Vue, Nuxt, AngularJS, Tailwind, Three.js</text>
+
+    <text x="0" y="120" class="mono key">Backend</text>
+    <text x="88" y="120" class="mono colon">:</text>
+    <text x="102" y="120" class="mono val">Node.js, Express, Laravel, Firebase</text>
+
+    <text x="0" y="146" class="mono key">Database</text>
+    <text x="88" y="146" class="mono colon">:</text>
+    <text x="102" y="146" class="mono val">PostgreSQL, MySQL, MongoDB</text>
+
+    <text x="0" y="172" class="mono key">Now</text>
+    <text x="88" y="172" class="mono colon">:</text>
+    <text x="102" y="172" class="mono">
+      <tspan class="val-now">Antigravity + Codex</tspan><tspan dx="10" class="val-muted">// all I need now</tspan>
+    </text>
+
+    <text x="0" y="198" class="mono key">Contact</text>
+    <text x="88" y="198" class="mono colon">:</text>
+    <text x="102" y="198" class="mono val">fb.com/t1byte</text>
+
+    <!-- Classic terminal color swatches -->
+    <g transform="translate(0, 220)">
+      <rect x="0"   y="0" width="22" height="12" rx="2" fill="#24292f" />
+      <rect x="26"  y="0" width="22" height="12" rx="2" fill="#cf222e" />
+      <rect x="52"  y="0" width="22" height="12" rx="2" fill="#1a7f37" />
+      <rect x="78"  y="0" width="22" height="12" rx="2" fill="#bc4c00" />
+      <rect x="104" y="0" width="22" height="12" rx="2" fill="#0969da" />
+      <rect x="130" y="0" width="22" height="12" rx="2" fill="#8250df" />
+      <rect x="156" y="0" width="22" height="12" rx="2" fill="#1b7c83" />
+      <rect x="182" y="0" width="22" height="12" rx="2" fill="#6e7781" />
+    </g>
+  </g>
+
+  <!-- Idle prompt with blinking cursor -->
+  <text x="28" y="374" class="mono prompt-sym">❯</text>
+  <rect x="46" y="361" width="8" height="16" rx="1" fill="#0969da">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1.1s" repeatCount="indefinite" />
+  </rect>
+</svg>
